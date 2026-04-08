@@ -1,4 +1,3 @@
-[N. DE E. DE CONFORMIDAD CON EL TRANSITORIO PRIMERO DEL PRESENTE ORDENAMIENTO, ENTRA EN VIGOR EL DÍA PRIMERO DE ENERO DEL AÑO DOS MIL DIECINUEVE.]
 LEY NÚMERO 18 DE REMUNERACIONES DE LOS SERVIDORES PÚBLICOS DEL ESTADO DE GUERRERO
 Ley publicada en el Periódico Oficial del Estado de Guerrero, el viernes 14 de diciembre de 2018.
 HÉCTOR ANTONIO ASTUDILLO FLORES, Gobernador Constitucional del Estado Libre y Soberano de Guerrero, a sus habitantes, sabed
