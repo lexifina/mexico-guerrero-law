@@ -1,0 +1,21 @@
+{
+ "corpus": "mx/guerrero/acts",
+ "path": "mexico/guerrero/acts",
+ "acts": 179,
+ "future_branch": "futuro",
+ "publisher": "Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx)",
+ "name": "Guerrero",
+ "code": "MX-GRO",
+ "language": "es",
+ "coverage": "179 acts, 663 dated versions from 1917-11-03 to 2026-10-24",
+ "history": "in-force",
+ "history_from": "1917-11-03",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Suprema Corte de Justicia de la Nación, Legislación (legislacion.scjn.gob.mx).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
